@@ -1,0 +1,63 @@
+.hero-carousel{
+  margin-bottom:50px;
+}
+
+/* Slide */
+
+.carousel-item{
+  height:70vh;
+  background:#fff;
+}
+
+.carousel-item img{
+  height:100%;
+  object-fit:cover;
+  filter:none; /* remove dark overlay for Amazon style */
+}
+
+/* Hero Text */
+
+.hero-text{
+  bottom:20%;
+  text-align:left;
+  color:#111;
+  background:rgba(255,255,255,0.9); /* light card overlay */
+  padding:20px 30px;
+  border-radius:8px;
+  max-width:420px;
+}
+
+.hero-text h1{
+  font-size:2.2rem;
+  font-weight:700;
+  margin-bottom:10px;
+}
+
+.hero-text p{
+  font-size:1rem;
+  margin-bottom:12px;
+  color:#565959;
+}
+
+/* Button */
+
+.btn-shop{
+  background:#FFD814; /* Amazon yellow */
+  color:#0F1111;
+  padding:8px 20px;
+  border-radius:20px;
+  font-weight:600;
+  border:1px solid #FCD200;
+  transition:0.2s;
+}
+
+.btn-shop:hover{
+  background:#F7CA00;
+}
+
+/* Controls (optional subtle style) */
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+  filter:invert(1); /* visible on images */
+}

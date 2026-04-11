@@ -1,0 +1,86 @@
+/* Category section */
+
+.categories{
+  padding:60px 8%;
+  background:#f3f3f3; /* Amazon light grey */
+}
+
+/* Title */
+
+.section-title{
+  text-align:left; /* Amazon uses left align */
+  font-size:22px;
+  font-weight:700;
+  color:#0F1111;
+  margin-bottom:25px;
+}
+
+/* Card container */
+
+.cards-list{
+  width:100%;
+  display:flex;
+  justify-content:flex-start;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+/* Card */
+
+.card{
+  width:260px;
+  background:#fff;
+  border:1px solid #ddd;
+  border-radius:8px;
+  overflow:hidden;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+/* Image */
+
+.card_image{
+  padding:15px;
+  height:180px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#fff;
+}
+
+.card_image img{
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain;
+}
+
+/* Title */
+
+.card_title{
+  padding:12px;
+  text-align:left;
+  font-size:14px;
+  font-weight:600;
+  color:#0F1111;
+}
+
+/* Hover */
+
+.card:hover{
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+
+@media (max-width:768px){
+
+  .cards-list{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .card{
+    width:90%;
+  }
+
+}

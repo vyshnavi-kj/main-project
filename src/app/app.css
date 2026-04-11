@@ -1,0 +1,34 @@
+/* Global Theme */
+
+body{
+font-family: 'Segoe UI', sans-serif;
+background:#f8fafc;
+color:#1e293b;
+}
+
+/* Primary Buttons */
+.btn-primary{
+background:#0ea5e9;
+border:none;
+}
+
+.btn-primary:hover{
+background:#0284c7;
+}
+
+/* Cards */
+.card{
+border:none;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* Section spacing */
+.section{
+padding:60px 0;
+}
