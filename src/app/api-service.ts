@@ -6,9 +6,9 @@ import { HttpClient } from '@angular/common/http';
 export class ApiService {
 constructor(private http:HttpClient){}
 getproducts(){
-  return this.http.get('https://fakestoreapi.com/products');
+  return this.http.get('https://api.escuelajs.co/api/v1/products');
 }
 getproductdetailsbyId(id:number){
-  return this.http.get(`https://fakestoreapi.com/products/${id}` );
+  return this.http.get(`https://api.escuelajs.co/api/v1/products/${id}` );
 }
 }

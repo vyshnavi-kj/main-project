@@ -11,7 +11,7 @@ import { ChangeDetectorRef } from '@angular/core';
 export class Details {
 
   product: any;
-  id: number = 0;
+  id: number =0;
 
   constructor(
     private route: ActivatedRoute,
@@ -25,6 +25,7 @@ export class Details {
     this.apiService.getproductdetailsbyId(this.id).subscribe((data: any) => {
       this.product = data;
       this.cdr.detectChanges();
+      
     });
   }
 }

@@ -1,14 +1,15 @@
 .contact_us{
-  background:#f3f3f3;
+  background:#eef7f1; /* light green background */
   padding:80px 0;
 }
 
 .contact_inner{
-  background:#fff;
-  border-radius:8px;
-  border:1px solid #ddd;
+  background:#ffffff;
+  border-radius:12px;
+  border:1px solid #d7e8dc;
   position:relative;
   padding:30px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.06);
 }
 
 /* Form section */
@@ -20,12 +21,12 @@
 .contact_field h3{
   font-size:26px;
   font-weight:700;
-  color:#111;
+  color:#1b5e20; /* GreenCart green */
   margin-bottom:8px;
 }
 
 .contact_field p{
-  color:#565959;
+  color:#4e5d52;
   margin-bottom:20px;
   font-size:14px;
 }
@@ -33,33 +34,36 @@
 /* Input */
 
 .contact_field .form-control{
-  border:1px solid #ccc;
-  border-radius:6px;
+  border:1px solid #cfe3d5;
+  border-radius:8px;
   margin-bottom:15px;
   font-size:14px;
   padding:10px;
+  transition:0.2s;
 }
 
 .contact_field .form-control:focus{
-  box-shadow:none;
-  border-color:#ffa41c; /* Amazon focus */
+  box-shadow:0 0 0 3px rgba(102,187,106,0.2);
+  border-color:#66bb6a; /* green focus */
 }
 
 /* Button */
 
 .contact_form_submit{
-  background:#FFD814;
-  border:1px solid #FCD200;
-  color:#0F1111;
+  background:#66bb6a; /* GreenCart button */
+  border:1px solid #43a047;
+  color:#ffffff;
   padding:10px;
   width:100%;
-  border-radius:20px;
+  border-radius:25px;
   font-weight:600;
-  transition:0.2s;
+  transition:0.25s;
 }
 
 .contact_form_submit:hover{
-  background:#F7CA00;
+  background:#2e7d32;
+  transform:translateY(-2px);
+  box-shadow:0 4px 10px rgba(46,125,50,0.3);
 }
 
 /* Contact Info Card */
@@ -69,11 +73,12 @@
   right:-30px;
   top:50%;
   transform:translateY(-50%);
-  background:#232F3E; /* Amazon dark blue */
-  color:white;
+  background:#1b5e20; /* dark green instead of navy */
+  color:#fff;
   padding:30px;
   width:240px;
-  border-radius:8px;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.15);
 }
 
 .contact_info_sec h4{
@@ -93,6 +98,7 @@
 .info_single i{
   margin-right:10px;
   font-size:16px;
+  color:#a5d6a7;
 }
 
 /* Social icons */
@@ -114,11 +120,12 @@
 
 .social_items a{
   font-size:18px;
-  color:#555;
+  color:#2e7d32;
+  transition:0.2s;
 }
 
 .social_items a:hover{
-  color:#ffa41c;
+  color:#66bb6a;
 }
 
 /* Map section */
@@ -133,7 +140,8 @@
 
 .map_bind{
   margin-top:30px;
-  border-radius:8px;
+  border-radius:12px;
   overflow:hidden;
-  border:1px solid #ddd;
+  border:1px solid #d7e8dc;
+  box-shadow:0 4px 10px rgba(0,0,0,0.05);
 }

@@ -7,61 +7,61 @@
 /* Title */
 
 .faq-title{
-  text-align:left; /* Amazon style = left aligned */
+  text-align:left;
   margin-bottom:30px;
   font-size:28px;
   font-weight:700;
-  color:#111;
+  color:#1b5e20; /* dark green */
 }
 
 /* Accordion item */
 
 .custom-accordion .accordion-item{
-  border:1px solid #ddd;
+  border:1px solid #d7e8dc;
   margin-bottom:12px;
-  border-radius:8px;
+  border-radius:10px;
   overflow:hidden;
-  background:#fff;
+  background:#ffffff;
 }
 
 /* Question */
 
 .custom-accordion .accordion-button{
-  background:#fff;
+  background:#ffffff;
   font-weight:600;
   font-size:15px;
-  color:#0F1111;
+  color:#1b5e20;
   padding:16px;
-  transition:0.2s;
+  transition:0.25s;
 }
 
 /* Active */
 
 .custom-accordion .accordion-button:not(.collapsed){
-  background:#f7fafa; /* subtle highlight */
-  color:#C7511F; /* Amazon orange */
+  background:#e8f5e9; /* light green highlight */
+  color:#2e7d32; /* main green */
 }
 
 /* Hover */
 
 .custom-accordion .accordion-button:hover{
-  background:#f3f3f3;
+  background:#f1f8f4;
 }
 
 /* Remove focus */
 
 .accordion-button:focus{
   box-shadow:none;
-  border-color:#ffa41c; /* Amazon focus highlight */
+  border-color:#66bb6a; /* green focus */
 }
 
 /* Answer */
 
 .custom-accordion .accordion-body{
-  background:#fff;
+  background:#ffffff;
   font-size:14px;
   line-height:1.6;
-  color:#565959;
-  border-top:1px solid #e7e7e7;
+  color:#4e5d52;
+  border-top:1px solid #e0eee5;
   padding:16px;
 }

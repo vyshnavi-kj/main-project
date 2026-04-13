@@ -1,24 +1,25 @@
-/* Card container */
+ /* Card container */
 
 .product-card{
   width:18rem;
-  border-radius:8px;
+  border-radius:12px;
   overflow:hidden;
   background:#ffffff;
-  border:1px solid #ddd;
-  transition:0.2s;
+  border:1px solid #d7e8dc;
+  transition:0.25s;
   display:flex;
   flex-direction:column;
 }
 
 .product-card:hover{
-  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  box-shadow:0 6px 16px rgba(46,125,50,0.15);
+  transform:translateY(-3px);
 }
 
 /* Image */
 
 .product-img{
-  background:#fff;
+  background:#f1f8f4; /* soft green background */
   padding:20px;
   display:flex;
   justify-content:center;
@@ -28,11 +29,11 @@
 
 .product-img img{
   max-height:180px;
-  transition:0.2s;
+  transition:0.25s;
 }
 
 .product-card:hover img{
-  transform:scale(1.03);
+  transform:scale(1.05);
 }
 
 /* Info */
@@ -48,8 +49,8 @@
 
 .product-title{
   font-size:15px;
-  font-weight:500;
-  color:#0F1111;
+  font-weight:600;
+  color:#1b5e20; /* GreenCart theme */
   min-height:40px;
 }
 
@@ -57,7 +58,7 @@
 
 .product-desc{
   font-size:13px;
-  color:#565959;
+  color:#4e5d52;
   margin:8px 0;
 
   display:-webkit-box;
@@ -80,24 +81,25 @@
 .product-price{
   font-size:20px;
   font-weight:700;
-  color:#B12704; /* Amazon price color */
+  color:#2e7d32; /* green price instead of Amazon red */
 }
 
 /* Button */
 
 .btn-cart{
-  background:#FFD814; /* Amazon yellow */
-  border:1px solid #FCD200;
-  color:#0F1111;
+  background:#66bb6a; /* green button */
+  border:1px solid #43a047;
+  color:#ffffff;
   padding:6px 12px;
   border-radius:20px;
   font-size:13px;
   display:flex;
   align-items:center;
   gap:5px;
-  transition:0.2s;
+  transition:0.25s;
 }
 
 .btn-cart:hover{
-  background:#F7CA00;
+  background:#2e7d32;
+  border-color:#1b5e20;
 }

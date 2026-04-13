@@ -1,6 +1,6 @@
 .about-section{
-  padding:80px 8%;
-  background:#f3f3f3; /* Amazon-like light grey background */
+  padding:80px 6%;
+  background:#eef7f1; /* light green background */
 }
 
 /* Container */
@@ -9,19 +9,20 @@
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:60px;
+  gap:40px;
   flex-wrap:wrap;
-  background:#fff;
-  padding:40px;
-  border-radius:8px;
-  box-shadow:0 2px 8px rgba(0,0,0,0.08);
+  background:#ffffff;
+  padding:35px;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+  border-top:5px solid #2e7d32; /* green highlight */
 }
 
 /* Image */
 
 .about-image img{
-  width:260px;
-  filter:none; /* remove grayscale for product feel */
+  width:240px;
+  border-radius:10px;
 }
 
 /* Content */
@@ -31,14 +32,14 @@
 }
 
 .about-content h2{
-  font-size:32px;
-  margin-bottom:15px;
-  color:#111;
+  font-size:30px;
+  margin-bottom:12px;
+  color:#1b5e20; /* dark green */
   font-weight:700;
 }
 
 .about-content p{
-  color:#555;
+  color:#444;
   margin-bottom:12px;
   line-height:1.6;
   font-size:15px;
@@ -48,7 +49,7 @@
 
 .about-stats{
   display:flex;
-  gap:40px;
+  gap:25px;
   margin-top:25px;
   flex-wrap:wrap;
 }
@@ -56,28 +57,49 @@
 /* Each stat */
 
 .stat{
-  background:#fafafa;
-  padding:15px 25px;
-  border-radius:6px;
-  border:1px solid #e0e0e0;
+  background:#f1f8f4;
+  padding:15px 20px;
+  border-radius:10px;
+  border:1px solid #d0e8d8;
   transition:0.3s;
 }
 
 .stat:hover{
-  box-shadow:0 2px 6px rgba(0,0,0,0.1);
-  transform:translateY(-3px);
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  transform:translateY(-4px) scale(1.02);
 }
 
+/* Stat heading */
+
 .stat h3{
-  color:#B12704; /* Amazon price color */
-  font-size:24px;
+  color:#2e7d32; /* green instead of Amazon orange */
+  font-size:22px;
   margin-bottom:5px;
   font-weight:700;
 }
 
+/* Stat text */
+
 .stat p{
-  color:#777;
+  color:#666;
   font-size:13px;
+}
+
+/* Optional: add colorful product strip effect */
+
+.about-section::before{
+  content:"";
+  display:block;
+  height:80px;
+  background:linear-gradient(
+    to right,
+    #66bb6a,
+    #ffa726,
+    #ef5350,
+    #42a5f5
+  );
+  margin-bottom:30px;
+  border-radius:8px;
 }
 
 /* Responsive */
@@ -95,7 +117,7 @@
   }
 
   .about-image img{
-    width:200px;
+    width:180px;
   }
 
 }

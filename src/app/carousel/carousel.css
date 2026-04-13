@@ -6,58 +6,68 @@
 
 .carousel-item{
   height:70vh;
-  background:#fff;
+  background:#f1f8f4; /* soft green background tone */
+  position:relative;
 }
 
 .carousel-item img{
   height:100%;
   object-fit:cover;
-  filter:none; /* remove dark overlay for Amazon style */
+  filter:brightness(0.95); /* slight soft tone for food freshness */
 }
 
 /* Hero Text */
 
 .hero-text{
-  bottom:20%;
+  bottom:18%;
+  left:5%;
   text-align:left;
-  color:#111;
-  background:rgba(255,255,255,0.9); /* light card overlay */
-  padding:20px 30px;
-  border-radius:8px;
-  max-width:420px;
+  color:#1b5e20;
+  background:rgba(255,255,255,0.92); /* clean fresh card */
+  padding:22px 28px;
+  border-radius:14px;
+  max-width:450px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+  border-left:5px solid #66bb6a; /* green accent like Instamart */
 }
 
 .hero-text h1{
   font-size:2.2rem;
   font-weight:700;
   margin-bottom:10px;
+  color:#1b5e20;
 }
 
 .hero-text p{
   font-size:1rem;
   margin-bottom:12px;
-  color:#565959;
+  color:#4e5d52;
 }
 
 /* Button */
 
 .btn-shop{
-  background:#FFD814; /* Amazon yellow */
-  color:#0F1111;
-  padding:8px 20px;
-  border-radius:20px;
+  background:#66bb6a; /* GreenCart green */
+  color:#fff;
+  padding:9px 22px;
+  border-radius:25px;
   font-weight:600;
-  border:1px solid #FCD200;
-  transition:0.2s;
+  border:1px solid #43a047;
+  transition:0.25s;
 }
 
 .btn-shop:hover{
-  background:#F7CA00;
+  background:#2e7d32;
+  transform:translateY(-2px);
+  box-shadow:0 4px 10px rgba(46,125,50,0.3);
 }
 
-/* Controls (optional subtle style) */
+/* Controls */
 
 .carousel-control-prev-icon,
 .carousel-control-next-icon{
-  filter:invert(1); /* visible on images */
+  filter:invert(0); /* keep natural visibility */
+  background-color:rgba(0,0,0,0.3);
+  border-radius:50%;
+  padding:10px;
 }
